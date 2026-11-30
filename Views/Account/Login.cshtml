@@ -1,0 +1,14 @@
+@model LoginForm
+@{ ViewData["Title"] = "Вход"; }
+<section class="panel account">
+    <h1>Вход</h1>
+    <form asp-action="Login" method="post">
+        <label asp-for="Email">Электронная почта</label>
+        <input asp-for="Email" autocomplete="username" required>
+        <label asp-for="Password">Пароль</label>
+        <input asp-for="Password" autocomplete="current-password" required>
+        <div asp-validation-summary="All" class="error"></div>
+        <button>Войти</button>
+    </form>
+    <a asp-action="Register">Создать аккаунт</a>
+</section>

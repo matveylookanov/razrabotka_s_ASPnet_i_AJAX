@@ -1,0 +1,13 @@
+.git
+**/bin
+**/obj
+App_Data
+**/*.db*
+**/*.sqlite*
+.vs
+.vscode
+.env
+**/*.pfx
+**/*.pem
+README.md
+shopping-list.bundle

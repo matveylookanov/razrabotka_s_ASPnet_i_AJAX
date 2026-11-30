@@ -1,0 +1,37 @@
+:root { font-family: "Segoe UI", sans-serif; color: #213b32; background: #f6f6ee; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+header { background: #194c3c; color: white; }
+.bar, main { max-width: 900px; margin: auto; padding: 16px 24px; }
+.bar, .brand, .entry, #items li, .check { display: flex; align-items: center; gap: 12px; }
+.bar { justify-content: space-between; min-height: 68px; }
+.brand { text-decoration: none; color: inherit; font-weight: 700; }
+.brand span { background: #dceba1; color: #194c3c; padding: 2px 7px; border-radius: 7px; }
+main { padding-top: clamp(32px, 7vw, 72px); }
+h1 { font: bold clamp(32px, 5vw, 48px) Georgia, serif; margin: 0 0 24px; }
+.panel { padding: clamp(18px, 4vw, 36px); border: 1px solid #d9ded1; border-radius: 18px; background: #fffef9; }
+.account { max-width: 440px; margin: auto; }
+.account form { display: grid; gap: 8px; margin-bottom: 22px; }
+a { color: #206148; }
+label { font-weight: 600; }
+.entry { margin-top: 8px; }
+input, button { font: inherit; }
+input:not([type=checkbox]) { width: 100%; min-width: 0; padding: 11px; border: 1px solid #99aa9e; border-radius: 8px; }
+button { cursor: pointer; font-weight: 600; padding: 11px 16px; border: 0; border-radius: 8px; background: #19533e; color: white; }
+button:hover { filter: brightness(.9); }
+button:disabled { opacity: .6; }
+.secondary { color: #184b38; background: #e7efdd; }
+.remove { color: #8e3627; background: #faeee7; }
+.error { color: #982f22; }
+.error:empty, .validation-summary-valid { display: none; }
+#items { list-style: none; margin: 20px 0 0; padding: 0; }
+#items li { padding: 14px 0; border-top: 1px solid #dde2d6; }
+.check { gap: 5px; font-size: .9rem; }
+.check input { accent-color: #19533e; width: 18px; height: 18px; }
+li:has(:checked) .item-name { color: #52645a; text-decoration: line-through; }
+:focus-visible { outline: 3px solid #c28424; outline-offset: 2px; }
+@media (max-width: 650px) {
+    #items li { flex-wrap: wrap; }
+    #items .item-name { flex: 1; min-width: 55%; }
+    .bar, main { padding-inline: 14px; }
+}

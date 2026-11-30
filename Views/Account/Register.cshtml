@@ -1,0 +1,16 @@
+@model RegisterForm
+@{ ViewData["Title"] = "Регистрация"; }
+<section class="panel account">
+    <h1>Регистрация</h1>
+    <form asp-action="Register" method="post">
+        <label asp-for="Email">Электронная почта</label>
+        <input asp-for="Email" autocomplete="username" required>
+        <label asp-for="Password">Пароль (от 8 символов)</label>
+        <input asp-for="Password" autocomplete="new-password" minlength="8" required>
+        <label asp-for="ConfirmPassword">Повторите пароль</label>
+        <input asp-for="ConfirmPassword" autocomplete="new-password" required>
+        <div asp-validation-summary="All" class="error"></div>
+        <button>Зарегистрироваться</button>
+    </form>
+    <a asp-action="Login">Уже есть аккаунт? Войти</a>
+</section>

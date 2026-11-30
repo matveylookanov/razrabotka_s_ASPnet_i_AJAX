@@ -1,0 +1,24 @@
+@{ ViewData["Title"] = "Покупки"; }
+<h1>Мои покупки</h1>
+<section class="panel">
+    <form id="add-form">
+        @Html.AntiForgeryToken()
+        <label for="new-name">Название покупки</label>
+        <div class="entry">
+            <input id="new-name" placeholder="Например, молоко" required>
+            <button>Добавить</button>
+        </div>
+    </form>
+    <p id="error" class="error" role="alert"></p>
+    <p id="empty" hidden>Список пока пуст. Добавьте первую покупку.</p>
+    <ul id="items"></ul>
+</section>
+<template id="item-template">
+    <li>
+        <label class="check"><input type="checkbox"> Куплено</label>
+        <input class="item-name" aria-label="Название покупки" required>
+        <button class="secondary save" type="button">Сохранить</button>
+        <button class="remove" type="button">Удалить</button>
+    </li>
+</template>
+<script src="~/shopping.js" defer></script>

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>@ViewData["Title"] | Мой список покупок</title>
+    <link rel="stylesheet" href="~/site.css">
+</head>
+<body>
+    <header><div class="bar">
+        <a class="brand" href="/"><span aria-hidden="true">✓</span> Мой список покупок</a>
+        @if (User.Identity?.IsAuthenticated == true)
+        {
+            <form asp-controller="Account" asp-action="Logout" method="post">
+                <button class="secondary">Выйти</button>
+            </form>
+        }
+    </div></header>
+    <main>@RenderBody()</main>
+</body>
+</html>

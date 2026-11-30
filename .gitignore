@@ -1,0 +1,13 @@
+bin/
+obj/
+/App_Data/
+*.db*
+*.sqlite*
+.vs/
+.vscode/
+*.user
+*.suo
+.env
+*.pfx
+*.pem
+shopping-list.bundle
