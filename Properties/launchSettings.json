@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "ShoppingList": {
+      "commandName": "Project",
+      "applicationUrl": "http://localhost:8080"
+    }
+  }
+}
